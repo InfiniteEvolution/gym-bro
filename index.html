@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gym Bro - One Subscription, Every Gym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <div class="shell nav glass">
+      <button class="brand" data-view="explore" aria-label="Gym Bro home">
+        <span class="brand-mark">GB</span>
+        <span><span class="brand-name">Gym Bro</span><span class="brand-sub">One pass · Anytime · Anywhere</span></span>
+      </button>
+      <nav class="tabs" aria-label="Main navigation">
+        <button class="tab active" data-view="explore">Explore</button>
+        <button class="tab" data-view="plans">Plans</button>
+        <button class="tab" data-view="pass">My Pass</button>
+      </nav>
+      <button class="plan-pill" data-view="plans"><span class="pulse"></span><span id="headerPlan">Pro Plan</span></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="explore" class="view">
+      <div class="hero glass">
+        <div class="hero-top">
+          <div>
+            <div class="eyebrow"><span class="pulse"></span>One Subscription · Multi-city access · Live slot & crowd tracking</div>
+            <h1>Workout anytime, anywhere, anyhow</h1>
+            <p class="hero-copy">Join any partner gym across cities with one pass. Check live slot availability, daily visitors, community engagement, and category ratings before you go.</p>
+          </div>
+          <div class="kpis">
+            <div class="kpi glass-subtle"><div class="kpi-label">Open Slots</div><div class="kpi-value" id="slotKpi">28</div></div>
+            <div class="kpi glass-subtle"><div class="kpi-label">Visitors Today</div><div class="kpi-value" id="visitorKpi">1,420</div></div>
+            <div class="kpi glass-subtle"><div class="kpi-label">Engagement</div><div class="kpi-value green">91%</div></div>
+          </div>
+        </div>
+        <div class="filters">
+          <div class="filter-row">
+            <div class="search"><span class="search-icon">⌕</span><input id="search" class="control" placeholder="Search gym, city, pincode, or workout..."></div>
+            <select id="city" class="control"><option value="All">All Cities</option><option>Kochi</option><option>Thrissur</option><option>Bengaluru</option><option>Mumbai</option></select>
+            <div class="pills" id="typePills">
+              <button class="pill active" data-type="All">All Types</button><button class="pill" data-type="Unisex">Unisex</button><button class="pill" data-type="Men">Men Only</button><button class="pill" data-type="Women">Women Only</button>
+            </div>
+            <select id="tier" class="control"><option value="All">All Tiers</option><option>Lite</option><option>Pro</option><option>Premium</option><option>Luxe</option></select>
+            <select id="sort" class="control"><option value="rating">Top Rated</option><option value="engagement">Highest Engagement</option><option value="visitors">Most Visitors</option></select>
+          </div>
+          <div class="activity-row">
+            <span class="label">Workouts:</span>
+            <button class="activity-pill active" data-activity="All">All</button><button class="activity-pill" data-activity="Gym Workout">Gym Workout</button><button class="activity-pill" data-activity="CrossFit">CrossFit</button><button class="activity-pill" data-activity="Pilates">Pilates</button><button class="activity-pill" data-activity="Yoga">Yoga</button><button class="activity-pill" data-activity="MMA">MMA</button><button class="activity-pill" data-activity="Swimming">Swimming</button>
+          </div>
+        </div>
+      </div>
+      <div class="grid" id="gymGrid"></div>
+    </section>
+
+    <section id="plans" class="view hidden">
+      <div class="plans-banner">
+        <div>
+          <div class="priority-label">⚡ Gym Bro Priority Pass</div>
+          <h1>Already a Gym Bro member? Skip peak-hour waitlists.</h1>
+          <p>Existing subscribers on Pro, Premium, or Luxe can activate Priority Pass to unlock reserved spots even when peak evening slots hit 100% capacity.</p>
+        </div>
+        <div class="priority-box">
+          <div class="priority-status"><span>Member ID Verification</span><span id="priorityStatus">Not Active</span></div>
+          <div class="member-row"><input id="memberId" class="control" value="GYMBRO-4829"><button id="priorityToggle" class="amber-btn">Activate</button></div>
+          <p>Your current plan (<b id="priorityPlan">Pro</b>) includes <b id="priorityAllowance">2 Priority Passes/mo</b>.</p>
+        </div>
+      </div>
+      <h2 class="section-title">One Subscription · 4 Flexible Tiers</h2>
+      <p class="section-copy">Access gyms across cities, multiple workout formats, and priority peak-hour entry.</p>
+      <div class="plans-grid" id="plansGrid"></div>
+    </section>
+
+    <section id="pass" class="view hidden">
+      <div class="pass-grid">
+        <div class="pass-card">
+          <div class="pass-eyebrow">ACTIVE ONEPASS</div><h2 id="passTierName">Pro Pass</h2><div class="member-id" id="passMemberId">ID: GYMBRO-4829</div>
+          <div class="qr"><div class="qr-inner"></div></div><div class="qr-copy">Scan at any partner gym desk</div>
+          <button class="emerald-btn full" data-view="plans">Upgrade or Manage Priority Pass</button>
+        </div>
+        <div class="pass-main glass">
+          <div class="pass-heading"><div><h2>Your Booked Sessions</h2><p>Check in at the gym desk or cancel anytime to release your slot.</p></div><button class="emerald-btn" data-view="explore">+ Book a Gym</button></div>
+          <div id="bookingsList" class="empty glass-subtle"><b>No slots booked yet</b><div>Pick any partner gym from Explore to reserve your workout slot.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
