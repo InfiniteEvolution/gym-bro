@@ -253,6 +253,30 @@
               <input id="searchInput" type="text" placeholder="Search gym, city, pincode (e.g. 682011), or workout..." class="liquid-input w-full pl-10 pr-4 py-2.5 text-sm rounded-full focus:outline-none text-slate-900 placeholder-slate-400" />
             </div>
 
+            <!-- Mobile Horizontal Filter Cards (Reference Design) -->
+            <div class="flex sm:hidden items-stretch gap-3 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Quick gym filters">
+              <button type="button" data-quick-filter="all" class="quick-filter-card min-w-[168px] flex-1 text-left rounded-[22px] p-3.5 border border-emerald-500/60 bg-emerald-500/10 transition-all">
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center">
+                    <i data-lucide="globe" class="w-4 h-4"></i>
+                  </span>
+                  <span id="quickAllCount" class="px-2.5 py-0.5 rounded-full bg-white/80 text-slate-700 text-[11px] font-bold">6 gyms</span>
+                </div>
+                <div class="text-sm font-extrabold text-slate-900">All Gyms</div>
+                <div class="text-[11px] font-medium text-slate-600">Global network</div>
+              </button>
+              <button type="button" data-quick-filter="priority" class="quick-filter-card min-w-[168px] flex-1 text-left rounded-[22px] p-3.5 liquid-glass-subtle transition-all">
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="w-8 h-8 rounded-full bg-amber-400/25 text-amber-600 flex items-center justify-center">
+                    <i data-lucide="zap" class="w-4 h-4"></i>
+                  </span>
+                  <span id="quickPriorityCount" class="px-2.5 py-0.5 rounded-full bg-white/80 text-slate-700 text-[11px] font-bold">4 gyms</span>
+                </div>
+                <div class="text-sm font-extrabold text-slate-900">Priority Peak</div>
+                <div class="text-[11px] font-medium text-slate-600">Skip full slots</div>
+              </button>
+            </div>
+
             <!-- City Selector -->
             <select id="cityFilter" aria-label="Filter by city" class="liquid-input px-4 py-2.5 text-xs font-semibold rounded-full focus:outline-none text-slate-800">
               <option value="All">All Cities</option>
