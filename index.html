@@ -278,7 +278,7 @@
             </div>
 
             <!-- City Selector -->
-            <select id="cityFilter" aria-label="Filter by city" class="liquid-input px-4 py-2.5 text-xs font-semibold rounded-full focus:outline-none text-slate-800">
+            <select id="cityFilter" aria-label="Filter by city" class="hidden sm:block liquid-input px-4 py-2.5 text-xs font-semibold rounded-full focus:outline-none text-slate-800">
               <option value="All">All Cities</option>
               <option value="Kochi">Kochi</option>
               <option value="Thrissur">Thrissur</option>
@@ -287,7 +287,7 @@
             </select>
 
             <!-- Gym Type Capsule Pills -->
-            <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar liquid-pill-track p-1 rounded-full" role="group" aria-label="Filter by gym type">
+            <div class="hidden sm:flex items-center gap-1.5 overflow-x-auto no-scrollbar liquid-pill-track p-1 rounded-full" role="group" aria-label="Filter by gym type">
               <button type="button" data-type-filter="All" class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap">All Types</button>
               <button type="button" data-type-filter="Unisex" class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap">Unisex</button>
               <button type="button" data-type-filter="Men" class="type-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap">Men Only</button>
@@ -295,7 +295,7 @@
             </div>
 
             <!-- Tier Filter & Sort -->
-            <div class="flex items-center gap-2">
+            <div class="hidden sm:flex items-center gap-2">
               <select id="tierFilter" aria-label="Filter by subscription tier" class="liquid-input px-3.5 py-2.5 text-xs font-semibold rounded-full focus:outline-none text-slate-800">
                 <option value="All">All Tiers</option>
                 <option value="Included">In My Plan</option>
@@ -314,7 +314,7 @@
           </div>
 
           <!-- Workout Format Pills -->
-          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5" role="group" aria-label="Filter by workout style">
+          <div class="hidden sm:flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5" role="group" aria-label="Filter by workout style">
             <span class="text-[11px] font-semibold text-slate-500 mr-1 shrink-0">Workouts:</span>
             <button type="button" data-activity-filter="All" class="activity-pill px-3 py-1 rounded-full text-[11px] font-semibold transition-all whitespace-nowrap">All</button>
             <button type="button" data-activity-filter="Gym Workout" class="activity-pill px-3 py-1 rounded-full text-[11px] font-semibold transition-all whitespace-nowrap">Gym Workout</button>
